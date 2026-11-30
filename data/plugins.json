@@ -77,7 +77,7 @@
     "end": "2026.10.09",
     "status": "done",
     "env": "Paper 26.3 / 바닐라 클라이언트",
-    "summary": "클라이언트 렌더 기반 나침반 플러그인입니다.",
+    "summary": "리소스팩 렌더 기반 나침반 플러그인입니다.",
     "description": "<엘든 링>에서 영감을 받아 제작했습니다.\n서버 측 부하 및 지연에 영향 없이 클라이언트에서 계산하여 표시합니다.",
     "usesShader": false,
     "shaderNote": null,
