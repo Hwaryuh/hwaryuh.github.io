@@ -123,5 +123,25 @@
         "caption": "포스트 셰이더 연동"
       }
     ]
+  },
+  {
+    "id": "menu",
+    "title": "메뉴 레이아웃",
+    "subtitle": "",
+    "start": "2026.11.10",
+    "end": "2026.11.11",
+    "status": "done",
+    "env": "Paper 26.3 / 바닐라 클라이언트",
+    "summary": "다이얼로그를 활용한 서버사이드 플러그인입니다.",
+    "description": "<엘든 링>에서 영감을 받아 제작했습니다.\n예시는 인벤토리 화면입니다.",
+    "usesShader": false,
+    "shaderNote": null,
+    "videos": [
+      {
+        "src": "media/plugins/menu/2026-11-11-05-31-23_cut.mp4",
+        "poster": "media/plugins/menu/2026-11-11-05-31-23_cut-poster.webp",
+        "caption": ""
+      }
+    ]
   }
 ]
